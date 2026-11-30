@@ -1,0 +1,19 @@
+{
+  "name": "tourism-agency-server",
+  "version": "1.0.0",
+  "description": "ЛР №7, вариант 6: Турагентство. REST API (Express + Sequelize + PostgreSQL)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node src/seed/seed.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.11.5",
+    "sequelize": "^6.37.3"
+  }
+}

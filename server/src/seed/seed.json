@@ -1,0 +1,892 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Турция",
+      "visaCost": 0,
+      "description": "Курорты Средиземного и Эгейского морей, древняя история и термальные источники.",
+      "photoUrl": "https://picsum.photos/seed/turkey/900/600"
+    },
+    {
+      "id": 2,
+      "name": "Египет",
+      "visaCost": 2800,
+      "description": "Красное море, дайвинг, пирамиды Гизы и круизы по Нилу.",
+      "photoUrl": "https://picsum.photos/seed/egypt/900/600"
+    },
+    {
+      "id": 3,
+      "name": "ОАЭ",
+      "visaCost": 0,
+      "description": "Небоскрёбы, пляжи, пустынные сафари и шопинг-фестивали.",
+      "photoUrl": "https://picsum.photos/seed/uae/900/600"
+    },
+    {
+      "id": 4,
+      "name": "Таиланд",
+      "visaCost": 0,
+      "description": "Тропические острова, храмы Бангкока и тайский массаж.",
+      "photoUrl": "https://picsum.photos/seed/thailand/900/600"
+    },
+    {
+      "id": 5,
+      "name": "Италия",
+      "visaCost": 7500,
+      "description": "Рим, Венеция, Флоренция, Тоскана и лучшая кухня Европы.",
+      "photoUrl": "https://picsum.photos/seed/italy/900/600"
+    },
+    {
+      "id": 6,
+      "name": "Франция",
+      "visaCost": 7500,
+      "description": "Париж, замки Луары, Лазурный берег и винные регионы.",
+      "photoUrl": "https://picsum.photos/seed/france/900/600"
+    },
+    {
+      "id": 7,
+      "name": "Испания",
+      "visaCost": 7500,
+      "description": "Барселона, Андалусия, пляжи Коста-Бравы и фламенко.",
+      "photoUrl": "https://picsum.photos/seed/spain/900/600"
+    },
+    {
+      "id": 8,
+      "name": "Чехия",
+      "visaCost": 7500,
+      "description": "Прага, Карловы Вары и средневековые замки.",
+      "photoUrl": "https://picsum.photos/seed/czechia/900/600"
+    },
+    {
+      "id": 9,
+      "name": "Грузия",
+      "visaCost": 0,
+      "description": "Горы Кавказа, грузинская кухня, вино и серные бани Тбилиси.",
+      "photoUrl": "https://picsum.photos/seed/georgia/900/600"
+    },
+    {
+      "id": 10,
+      "name": "Китай",
+      "visaCost": 3500,
+      "description": "Великая стена, Шанхай, пагоды и горы Чжанцзяцзе.",
+      "photoUrl": "https://picsum.photos/seed/china/900/600"
+    },
+    {
+      "id": 11,
+      "name": "Германия",
+      "visaCost": 7500,
+      "description": "Берлин, Бавария, рождественские ярмарки и санатории Баден-Бадена.",
+      "photoUrl": "https://picsum.photos/seed/germany/900/600"
+    },
+    {
+      "id": 12,
+      "name": "Греция",
+      "visaCost": 7500,
+      "description": "Афины, острова Эгейского моря, Метеоры и оливковые рощи.",
+      "photoUrl": "https://picsum.photos/seed/greece/900/600"
+    }
+  ],
+  "routes": [
+    {
+      "id": 1,
+      "countryId": 1,
+      "name": "Анталья: пляжный отдых «всё включено»",
+      "durationDays": 7,
+      "description": "Маршрут «Анталья: пляжный отдых «всё включено»» — 7 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-1/900/600"
+    },
+    {
+      "id": 2,
+      "countryId": 1,
+      "name": "Стамбул — Каппадокия: экскурсионный тур",
+      "durationDays": 8,
+      "description": "Маршрут «Стамбул — Каппадокия: экскурсионный тур» — 8 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-2/900/600"
+    },
+    {
+      "id": 3,
+      "countryId": 1,
+      "name": "Памуккале: термальное лечение",
+      "durationDays": 10,
+      "description": "Маршрут «Памуккале: термальное лечение» — 10 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-3/900/600"
+    },
+    {
+      "id": 4,
+      "countryId": 2,
+      "name": "Хургада: курорт и дайвинг",
+      "durationDays": 7,
+      "description": "Маршрут «Хургада: курорт и дайвинг» — 7 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-4/900/600"
+    },
+    {
+      "id": 5,
+      "countryId": 2,
+      "name": "Каир — Луксор: путь фараонов",
+      "durationDays": 9,
+      "description": "Маршрут «Каир — Луксор: путь фараонов» — 9 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-5/900/600"
+    },
+    {
+      "id": 6,
+      "countryId": 3,
+      "name": "Дубай: отдых и шопинг-фестиваль",
+      "durationDays": 6,
+      "description": "Маршрут «Дубай: отдых и шопинг-фестиваль» — 6 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-6/900/600"
+    },
+    {
+      "id": 7,
+      "countryId": 3,
+      "name": "Абу-Даби: экскурсионный тур",
+      "durationDays": 5,
+      "description": "Маршрут «Абу-Даби: экскурсионный тур» — 5 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-7/900/600"
+    },
+    {
+      "id": 8,
+      "countryId": 4,
+      "name": "Пхукет: острова Андаманского моря",
+      "durationDays": 10,
+      "description": "Маршрут «Пхукет: острова Андаманского моря» — 10 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-8/900/600"
+    },
+    {
+      "id": 9,
+      "countryId": 4,
+      "name": "Бангкок — Паттайя",
+      "durationDays": 9,
+      "description": "Маршрут «Бангкок — Паттайя» — 9 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-9/900/600"
+    },
+    {
+      "id": 10,
+      "countryId": 4,
+      "name": "Чиангмай: храмы и джунгли",
+      "durationDays": 8,
+      "description": "Маршрут «Чиангмай: храмы и джунгли» — 8 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-10/900/600"
+    },
+    {
+      "id": 11,
+      "countryId": 5,
+      "name": "Рим — Флоренция — Венеция",
+      "durationDays": 8,
+      "description": "Маршрут «Рим — Флоренция — Венеция» — 8 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-11/900/600"
+    },
+    {
+      "id": 12,
+      "countryId": 5,
+      "name": "Тоскана: вино и кухня",
+      "durationDays": 7,
+      "description": "Маршрут «Тоскана: вино и кухня» — 7 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-12/900/600"
+    },
+    {
+      "id": 13,
+      "countryId": 5,
+      "name": "Римини: пляжный отдых",
+      "durationDays": 7,
+      "description": "Маршрут «Римини: пляжный отдых» — 7 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-13/900/600"
+    },
+    {
+      "id": 14,
+      "countryId": 6,
+      "name": "Париж: классический тур",
+      "durationDays": 6,
+      "description": "Маршрут «Париж: классический тур» — 6 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-14/900/600"
+    },
+    {
+      "id": 15,
+      "countryId": 6,
+      "name": "Замки Луары",
+      "durationDays": 5,
+      "description": "Маршрут «Замки Луары» — 5 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-15/900/600"
+    },
+    {
+      "id": 16,
+      "countryId": 6,
+      "name": "Лазурный берег",
+      "durationDays": 8,
+      "description": "Маршрут «Лазурный берег» — 8 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-16/900/600"
+    },
+    {
+      "id": 17,
+      "countryId": 7,
+      "name": "Барселона и Коста-Дорада",
+      "durationDays": 8,
+      "description": "Маршрут «Барселона и Коста-Дорада» — 8 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-17/900/600"
+    },
+    {
+      "id": 18,
+      "countryId": 7,
+      "name": "Андалусия: Севилья — Гранада",
+      "durationDays": 9,
+      "description": "Маршрут «Андалусия: Севилья — Гранада» — 9 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-18/900/600"
+    },
+    {
+      "id": 19,
+      "countryId": 8,
+      "name": "Прага — Карловы Вары",
+      "durationDays": 7,
+      "description": "Маршрут «Прага — Карловы Вары» — 7 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-19/900/600"
+    },
+    {
+      "id": 20,
+      "countryId": 8,
+      "name": "Чешские замки",
+      "durationDays": 5,
+      "description": "Маршрут «Чешские замки» — 5 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-20/900/600"
+    },
+    {
+      "id": 21,
+      "countryId": 9,
+      "name": "Тбилиси — Казбеги",
+      "durationDays": 6,
+      "description": "Маршрут «Тбилиси — Казбеги» — 6 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-21/900/600"
+    },
+    {
+      "id": 22,
+      "countryId": 9,
+      "name": "Батуми: пляжный отдых",
+      "durationDays": 7,
+      "description": "Маршрут «Батуми: пляжный отдых» — 7 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-22/900/600"
+    },
+    {
+      "id": 23,
+      "countryId": 9,
+      "name": "Кахетия: винный тур",
+      "durationDays": 5,
+      "description": "Маршрут «Кахетия: винный тур» — 5 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-23/900/600"
+    },
+    {
+      "id": 24,
+      "countryId": 10,
+      "name": "Пекин — Шанхай",
+      "durationDays": 9,
+      "description": "Маршрут «Пекин — Шанхай» — 9 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-24/900/600"
+    },
+    {
+      "id": 25,
+      "countryId": 10,
+      "name": "Санья: остров Хайнань",
+      "durationDays": 10,
+      "description": "Маршрут «Санья: остров Хайнань» — 10 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-25/900/600"
+    },
+    {
+      "id": 26,
+      "countryId": 11,
+      "name": "Берлин — Дрезден — Мюнхен",
+      "durationDays": 8,
+      "description": "Маршрут «Берлин — Дрезден — Мюнхен» — 8 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-26/900/600"
+    },
+    {
+      "id": 27,
+      "countryId": 11,
+      "name": "Баден-Баден: оздоровительный курс",
+      "durationDays": 12,
+      "description": "Маршрут «Баден-Баден: оздоровительный курс» — 12 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-27/900/600"
+    },
+    {
+      "id": 28,
+      "countryId": 11,
+      "name": "Шоппинг-тур в Мюнхен",
+      "durationDays": 4,
+      "description": "Маршрут «Шоппинг-тур в Мюнхен» — 4 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-28/900/600"
+    },
+    {
+      "id": 29,
+      "countryId": 12,
+      "name": "Афины и Пелопоннес",
+      "durationDays": 8,
+      "description": "Маршрут «Афины и Пелопоннес» — 8 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-29/900/600"
+    },
+    {
+      "id": 30,
+      "countryId": 12,
+      "name": "Крит: пляжный отдых",
+      "durationDays": 7,
+      "description": "Маршрут «Крит: пляжный отдых» — 7 дн. Проживание, трансфер и сопровождение гида включены.",
+      "photoUrl": "https://picsum.photos/seed/route-30/900/600"
+    }
+  ],
+  "sales": [
+    {
+      "id": 1,
+      "routeId": 8,
+      "purpose": "отдых",
+      "price": 102200,
+      "ticketsCount": 6,
+      "saleDate": "2026-07-27"
+    },
+    {
+      "id": 2,
+      "routeId": 4,
+      "purpose": "экскурсия",
+      "price": 53400,
+      "ticketsCount": 4,
+      "saleDate": "2026-01-23"
+    },
+    {
+      "id": 3,
+      "routeId": 9,
+      "purpose": "экскурсия",
+      "price": 95300,
+      "ticketsCount": 1,
+      "saleDate": "2026-09-26"
+    },
+    {
+      "id": 4,
+      "routeId": 11,
+      "purpose": "экскурсия",
+      "price": 145500,
+      "ticketsCount": 5,
+      "saleDate": "2026-06-03"
+    },
+    {
+      "id": 5,
+      "routeId": 8,
+      "purpose": "отдых",
+      "price": 123500,
+      "ticketsCount": 1,
+      "saleDate": "2025-07-22"
+    },
+    {
+      "id": 6,
+      "routeId": 29,
+      "purpose": "экскурсия",
+      "price": 92300,
+      "ticketsCount": 2,
+      "saleDate": "2025-11-21"
+    },
+    {
+      "id": 7,
+      "routeId": 3,
+      "purpose": "отдых",
+      "price": 70800,
+      "ticketsCount": 3,
+      "saleDate": "2026-03-22"
+    },
+    {
+      "id": 8,
+      "routeId": 30,
+      "purpose": "отдых",
+      "price": 105300,
+      "ticketsCount": 5,
+      "saleDate": "2026-03-11"
+    },
+    {
+      "id": 9,
+      "routeId": 12,
+      "purpose": "отдых",
+      "price": 126300,
+      "ticketsCount": 2,
+      "saleDate": "2026-09-24"
+    },
+    {
+      "id": 10,
+      "routeId": 23,
+      "purpose": "отдых",
+      "price": 53300,
+      "ticketsCount": 6,
+      "saleDate": "2026-09-22"
+    },
+    {
+      "id": 11,
+      "routeId": 29,
+      "purpose": "обучение",
+      "price": 108000,
+      "ticketsCount": 4,
+      "saleDate": "2026-01-16"
+    },
+    {
+      "id": 12,
+      "routeId": 6,
+      "purpose": "отдых",
+      "price": 103700,
+      "ticketsCount": 2,
+      "saleDate": "2026-03-25"
+    },
+    {
+      "id": 13,
+      "routeId": 23,
+      "purpose": "обучение",
+      "price": 46300,
+      "ticketsCount": 3,
+      "saleDate": "2026-05-10"
+    },
+    {
+      "id": 14,
+      "routeId": 3,
+      "purpose": "лечение",
+      "price": 74100,
+      "ticketsCount": 3,
+      "saleDate": "2026-08-01"
+    },
+    {
+      "id": 15,
+      "routeId": 3,
+      "purpose": "лечение",
+      "price": 77600,
+      "ticketsCount": 6,
+      "saleDate": "2026-01-10"
+    },
+    {
+      "id": 16,
+      "routeId": 16,
+      "purpose": "отдых",
+      "price": 127500,
+      "ticketsCount": 3,
+      "saleDate": "2026-06-21"
+    },
+    {
+      "id": 17,
+      "routeId": 4,
+      "purpose": "отдых",
+      "price": 56300,
+      "ticketsCount": 3,
+      "saleDate": "2026-05-18"
+    },
+    {
+      "id": 18,
+      "routeId": 25,
+      "purpose": "отдых",
+      "price": 145900,
+      "ticketsCount": 5,
+      "saleDate": "2026-04-06"
+    },
+    {
+      "id": 19,
+      "routeId": 21,
+      "purpose": "другое",
+      "price": 62400,
+      "ticketsCount": 6,
+      "saleDate": "2026-03-10"
+    },
+    {
+      "id": 20,
+      "routeId": 6,
+      "purpose": "шоп-тур",
+      "price": 108200,
+      "ticketsCount": 1,
+      "saleDate": "2026-03-24"
+    },
+    {
+      "id": 21,
+      "routeId": 10,
+      "purpose": "другое",
+      "price": 85200,
+      "ticketsCount": 2,
+      "saleDate": "2026-03-13"
+    },
+    {
+      "id": 22,
+      "routeId": 2,
+      "purpose": "отдых",
+      "price": 70900,
+      "ticketsCount": 2,
+      "saleDate": "2026-04-25"
+    },
+    {
+      "id": 23,
+      "routeId": 24,
+      "purpose": "экскурсия",
+      "price": 147300,
+      "ticketsCount": 6,
+      "saleDate": "2026-10-06"
+    },
+    {
+      "id": 24,
+      "routeId": 2,
+      "purpose": "экскурсия",
+      "price": 89200,
+      "ticketsCount": 6,
+      "saleDate": "2026-10-27"
+    },
+    {
+      "id": 25,
+      "routeId": 2,
+      "purpose": "обучение",
+      "price": 71600,
+      "ticketsCount": 5,
+      "saleDate": "2026-06-21"
+    },
+    {
+      "id": 26,
+      "routeId": 5,
+      "purpose": "другое",
+      "price": 91500,
+      "ticketsCount": 2,
+      "saleDate": "2026-10-13"
+    },
+    {
+      "id": 27,
+      "routeId": 3,
+      "purpose": "отдых",
+      "price": 76800,
+      "ticketsCount": 4,
+      "saleDate": "2026-09-19"
+    },
+    {
+      "id": 28,
+      "routeId": 3,
+      "purpose": "лечение",
+      "price": 69800,
+      "ticketsCount": 2,
+      "saleDate": "2025-04-14"
+    },
+    {
+      "id": 29,
+      "routeId": 8,
+      "purpose": "отдых",
+      "price": 99900,
+      "ticketsCount": 2,
+      "saleDate": "2026-07-20"
+    },
+    {
+      "id": 30,
+      "routeId": 5,
+      "purpose": "отдых",
+      "price": 80600,
+      "ticketsCount": 4,
+      "saleDate": "2025-09-26"
+    },
+    {
+      "id": 31,
+      "routeId": 9,
+      "purpose": "отдых",
+      "price": 108400,
+      "ticketsCount": 4,
+      "saleDate": "2025-11-26"
+    },
+    {
+      "id": 32,
+      "routeId": 9,
+      "purpose": "экскурсия",
+      "price": 99800,
+      "ticketsCount": 6,
+      "saleDate": "2026-07-18"
+    },
+    {
+      "id": 33,
+      "routeId": 7,
+      "purpose": "отдых",
+      "price": 81000,
+      "ticketsCount": 5,
+      "saleDate": "2026-08-24"
+    },
+    {
+      "id": 34,
+      "routeId": 1,
+      "purpose": "отдых",
+      "price": 47800,
+      "ticketsCount": 1,
+      "saleDate": "2026-05-08"
+    },
+    {
+      "id": 35,
+      "routeId": 26,
+      "purpose": "отдых",
+      "price": 95700,
+      "ticketsCount": 2,
+      "saleDate": "2026-06-10"
+    },
+    {
+      "id": 36,
+      "routeId": 7,
+      "purpose": "отдых",
+      "price": 95700,
+      "ticketsCount": 1,
+      "saleDate": "2025-04-13"
+    },
+    {
+      "id": 37,
+      "routeId": 3,
+      "purpose": "лечение",
+      "price": 75300,
+      "ticketsCount": 4,
+      "saleDate": "2026-08-24"
+    },
+    {
+      "id": 38,
+      "routeId": 19,
+      "purpose": "отдых",
+      "price": 73500,
+      "ticketsCount": 1,
+      "saleDate": "2026-01-27"
+    },
+    {
+      "id": 39,
+      "routeId": 4,
+      "purpose": "отдых",
+      "price": 50300,
+      "ticketsCount": 1,
+      "saleDate": "2025-06-14"
+    },
+    {
+      "id": 40,
+      "routeId": 12,
+      "purpose": "обучение",
+      "price": 121900,
+      "ticketsCount": 2,
+      "saleDate": "2025-04-19"
+    },
+    {
+      "id": 41,
+      "routeId": 5,
+      "purpose": "экскурсия",
+      "price": 79200,
+      "ticketsCount": 5,
+      "saleDate": "2026-07-23"
+    },
+    {
+      "id": 42,
+      "routeId": 20,
+      "purpose": "отдых",
+      "price": 61700,
+      "ticketsCount": 1,
+      "saleDate": "2026-05-15"
+    },
+    {
+      "id": 43,
+      "routeId": 5,
+      "purpose": "экскурсия",
+      "price": 74500,
+      "ticketsCount": 2,
+      "saleDate": "2025-08-08"
+    },
+    {
+      "id": 44,
+      "routeId": 15,
+      "purpose": "другое",
+      "price": 90200,
+      "ticketsCount": 3,
+      "saleDate": "2026-06-23"
+    },
+    {
+      "id": 45,
+      "routeId": 19,
+      "purpose": "отдых",
+      "price": 78100,
+      "ticketsCount": 2,
+      "saleDate": "2025-11-27"
+    },
+    {
+      "id": 46,
+      "routeId": 2,
+      "purpose": "обучение",
+      "price": 87200,
+      "ticketsCount": 4,
+      "saleDate": "2026-01-03"
+    },
+    {
+      "id": 47,
+      "routeId": 1,
+      "purpose": "экскурсия",
+      "price": 61500,
+      "ticketsCount": 1,
+      "saleDate": "2026-03-24"
+    },
+    {
+      "id": 48,
+      "routeId": 9,
+      "purpose": "экскурсия",
+      "price": 94900,
+      "ticketsCount": 2,
+      "saleDate": "2026-07-06"
+    },
+    {
+      "id": 49,
+      "routeId": 4,
+      "purpose": "экскурсия",
+      "price": 44100,
+      "ticketsCount": 1,
+      "saleDate": "2026-03-24"
+    },
+    {
+      "id": 50,
+      "routeId": 3,
+      "purpose": "лечение",
+      "price": 64400,
+      "ticketsCount": 3,
+      "saleDate": "2026-03-14"
+    },
+    {
+      "id": 51,
+      "routeId": 8,
+      "purpose": "отдых",
+      "price": 124500,
+      "ticketsCount": 3,
+      "saleDate": "2025-02-20"
+    },
+    {
+      "id": 52,
+      "routeId": 6,
+      "purpose": "отдых",
+      "price": 98700,
+      "ticketsCount": 2,
+      "saleDate": "2025-05-23"
+    },
+    {
+      "id": 53,
+      "routeId": 17,
+      "purpose": "другое",
+      "price": 95300,
+      "ticketsCount": 1,
+      "saleDate": "2025-09-08"
+    },
+    {
+      "id": 54,
+      "routeId": 20,
+      "purpose": "обучение",
+      "price": 66600,
+      "ticketsCount": 2,
+      "saleDate": "2025-04-15"
+    },
+    {
+      "id": 55,
+      "routeId": 4,
+      "purpose": "отдых",
+      "price": 46700,
+      "ticketsCount": 4,
+      "saleDate": "2026-02-13"
+    },
+    {
+      "id": 56,
+      "routeId": 3,
+      "purpose": "отдых",
+      "price": 82500,
+      "ticketsCount": 4,
+      "saleDate": "2026-09-16"
+    },
+    {
+      "id": 57,
+      "routeId": 10,
+      "purpose": "экскурсия",
+      "price": 87600,
+      "ticketsCount": 5,
+      "saleDate": "2026-08-09"
+    },
+    {
+      "id": 58,
+      "routeId": 4,
+      "purpose": "отдых",
+      "price": 57000,
+      "ticketsCount": 1,
+      "saleDate": "2026-03-17"
+    },
+    {
+      "id": 59,
+      "routeId": 25,
+      "purpose": "отдых",
+      "price": 132100,
+      "ticketsCount": 3,
+      "saleDate": "2026-08-03"
+    },
+    {
+      "id": 60,
+      "routeId": 8,
+      "purpose": "отдых",
+      "price": 120400,
+      "ticketsCount": 3,
+      "saleDate": "2026-05-27"
+    },
+    {
+      "id": 61,
+      "routeId": 19,
+      "purpose": "отдых",
+      "price": 65600,
+      "ticketsCount": 6,
+      "saleDate": "2026-01-09"
+    },
+    {
+      "id": 62,
+      "routeId": 3,
+      "purpose": "отдых",
+      "price": 73100,
+      "ticketsCount": 5,
+      "saleDate": "2026-09-25"
+    },
+    {
+      "id": 63,
+      "routeId": 25,
+      "purpose": "отдых",
+      "price": 139400,
+      "ticketsCount": 4,
+      "saleDate": "2026-04-23"
+    },
+    {
+      "id": 64,
+      "routeId": 1,
+      "purpose": "отдых",
+      "price": 58100,
+      "ticketsCount": 6,
+      "saleDate": "2026-02-12"
+    },
+    {
+      "id": 65,
+      "routeId": 12,
+      "purpose": "обучение",
+      "price": 115300,
+      "ticketsCount": 1,
+      "saleDate": "2025-09-25"
+    },
+    {
+      "id": 66,
+      "routeId": 29,
+      "purpose": "другое",
+      "price": 105000,
+      "ticketsCount": 1,
+      "saleDate": "2026-10-13"
+    },
+    {
+      "id": 67,
+      "routeId": 2,
+      "purpose": "обучение",
+      "price": 78400,
+      "ticketsCount": 1,
+      "saleDate": "2026-02-06"
+    },
+    {
+      "id": 68,
+      "routeId": 2,
+      "purpose": "отдых",
+      "price": 79800,
+      "ticketsCount": 3,
+      "saleDate": "2026-09-01"
+    },
+    {
+      "id": 69,
+      "routeId": 6,
+      "purpose": "шоп-тур",
+      "price": 101700,
+      "ticketsCount": 4,
+      "saleDate": "2026-10-25"
+    },
+    {
+      "id": 70,
+      "routeId": 4,
+      "purpose": "экскурсия",
+      "price": 56300,
+      "ticketsCount": 4,
+      "saleDate": "2026-01-01"
+    }
+  ]
+}
